@@ -1213,7 +1213,7 @@ function EducationSection() {
   const educationList = [
     {
       degree: "Master of Computer Applications (MCA)",
-      status: "Completed",
+      status: "2024 – 2026",
       institution: "GLS University, Ahmedabad",
       result: "7.0 CGPA",
       period: "Postgraduate",
