@@ -1215,14 +1215,14 @@ function EducationSection() {
       degree: "Master of Computer Applications (MCA)",
       status: "Completed",
       institution: "GLS University, Ahmedabad",
-      result: "70%",
+      result: "7.0 CGPA",
       period: "Postgraduate",
     },
     {
       degree: "Bachelor of Computer Applications (BCA)",
       status: "2021 – 2024",
       institution: "Shri V. J. Modha College of IT, Porbandar — Bhakta Kavi Narsinh Mehta University, Junagadh",
-      result: "82%",
+      result: "8.2 CGPA",
       period: "Undergraduate",
     },
   ];
