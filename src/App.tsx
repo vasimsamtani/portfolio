@@ -320,7 +320,7 @@ function HeroSection() {
 
         <FadeIn delay={0.2} y={30}>
           <h1 className="hero-heading font-black uppercase tracking-tight leading-none text-[13vw] sm:text-[14vw] md:text-[15vw] lg:text-[12rem]">
-            Hi, i&apos;m vasim
+            Hi, I&apos;m Vasim
           </h1>
         </FadeIn>
 
@@ -336,7 +336,7 @@ function HeroSection() {
             <span className="text-white font-medium">mobile application development</span>,{" "}
             <span className="text-white font-medium">Zoho CRM automation</span>, and{" "}
             <span className="text-white font-medium">AI workflow systems</span>. Builds native Android apps in Java with Firebase and cross-platform apps in Flutter, designs user-centred interfaces in Figma, and works in an{" "}
-            <span className="text-white font-medium">AI-augmented workflow</span> &mdash; utilizing AI tools for planning, development, and automation while personally reviewing, testing, and refining the result. MCA graduate from GLS University, Ahmedabad (Sem 4: 64%), with internship experience at Tectrionix, Ahmedabad.
+            <span className="text-white font-medium">AI-augmented workflow</span> &mdash; utilizing AI tools for planning, development, and automation while personally reviewing, testing, and refining the result. MCA graduate from GLS University, Ahmedabad, with internship experience at Tectrionix, Ahmedabad.
           </p>
         </FadeIn>
 
@@ -374,7 +374,6 @@ function HeroSection() {
 const techStack1 = [
   "Android Studio",
   "Java",
-  "Kotlin",
   "Flutter & Dart",
   "XML Layouts",
   "Firebase Realtime DB",
@@ -395,7 +394,7 @@ const techStack2 = [
   "AI Workflow Systems",
   "Prompt Engineering",
   "Git & GitHub",
-  "Unity & Unreal",
+  "Unity & Blender",
   "Software Testing",
 ];
 
@@ -456,7 +455,7 @@ function AboutSection() {
         <FadeIn delay={0.1} y={20} className="md:col-span-7">
           <div className="space-y-5 text-[#D7E2EA]/85 text-base sm:text-lg leading-relaxed font-light">
             <p>
-              I am an <strong className="text-white font-medium">MCA graduate from GLS University, Ahmedabad (Sem 4: 64%)</strong> with a dedicated focus on building intuitive mobile applications and streamlining digital workflows. My technical background centers around <strong className="text-white font-medium">native Android development</strong> (Java, Kotlin, XML, Firebase) along with cross-platform mobile development with <strong className="text-white font-medium">Flutter &amp; Dart</strong>.
+              I am an <strong className="text-white font-medium">MCA graduate from GLS University, Ahmedabad</strong> with a dedicated focus on building intuitive mobile applications and streamlining digital workflows. My technical background centers around <strong className="text-white font-medium">native Android development</strong> (Java, XML, Firebase) along with cross-platform mobile development with <strong className="text-white font-medium">Flutter &amp; Dart</strong>.
             </p>
             <p>
               In <strong className="text-white font-medium">February 2026</strong>, I completed a 4-month industry internship at <strong className="text-white font-medium">Tectrionix</strong> (Ahmedabad), where I gained practical experience designing web and mobile UI/UX in Figma, customizing business workflows in the <strong className="text-white font-medium">Zoho ecosystem</strong> with Deluge scripting, and deploying modern <strong className="text-white font-medium">AI automation tools</strong>.
@@ -476,7 +475,7 @@ function AboutSection() {
                 MCA Degree
               </h3>
               <p className="text-xs text-[#D7E2EA]/70 mt-1">
-                GLS University, Ahmedabad (Sem 4: 64%). Solid engineering foundation.
+                GLS University, Ahmedabad. Solid engineering foundation.
               </p>
             </div>
           </FadeIn>
@@ -641,8 +640,8 @@ const skillCategories = [
   {
     num: "01",
     name: "Mobile Development",
-    desc: "Building native Android apps with Java, Kotlin, XML, and Firebase, as well as cross-platform security applications in Flutter & Dart.",
-    tags: ["Java", "Kotlin", "Flutter & Dart", "Android Studio", "XML Layouts", "Material Design", "Firebase", "REST APIs"],
+    desc: "Building native Android apps with Java, XML, and Firebase, as well as cross-platform security applications in Flutter & Dart.",
+    tags: ["Java", "Flutter & Dart", "Android Studio", "XML Layouts", "Material Design", "Firebase", "REST APIs"],
   },
   {
     num: "02",
@@ -670,15 +669,9 @@ const skillCategories = [
   },
   {
     num: "06",
-    name: "Game & 3D",
-    desc: "Exploring 3D modeling, interactive environments, and game design basics across industry engines.",
-    tags: ["Unity", "Unreal Engine", "Blender", "Game Design Basics"],
-  },
-  {
-    num: "07",
     name: "Tools & Other",
-    desc: "Foundational software testing, agile sprints, version control with Git & GitHub, and multiple core programming paradigms.",
-    tags: ["Git & GitHub", "Software Testing", "Agile Sprints", "C", "C++", "C#", "HTML/CSS", "ASP.NET", "WordPress"],
+    desc: "Foundational software testing, agile sprints, version control with Git & GitHub, and web basics.",
+    tags: ["Git & GitHub", "Software Testing", "Agile Sprints", "HTML/CSS", "Unity", "Blender"],
   },
 ];
 
@@ -753,8 +746,9 @@ type Project = {
   category: string;
   desc: string;
   tools: string;
-  live: string;
+  live?: string;
   isMobile?: boolean;
+  features?: string[];
   screenshots?: Screenshot[];
   images: string[];
 };
@@ -762,50 +756,9 @@ type Project = {
 const projects: Project[] = [
   {
     number: "01",
-    name: "RomClub",
-    category: "Android Application",
-    desc: "A dedicated Android platform designed to centralize information, modules, and recovery guides for custom ROM enthusiasts and power users.",
-    tools: "Android Studio, Java, XML, Firebase",
-    live: "https://github.com/vasimsamtani/RomClub",
-    isMobile: true,
-    screenshots: [
-      {
-        src: "/projects/romclub/modules.jpg",
-        title: "Magisk & KernelSU Modules",
-        caption: "Curated module repository with Play Integrity fixes, audio mods & 1-tap zip downloads.",
-      },
-      {
-        src: "/projects/romclub/select-device.jpg",
-        title: "Device Detection & Selector",
-        caption: "Auto-detects active hardware and filters codenames across Xiaomi, Pixel, and OnePlus.",
-      },
-      {
-        src: "/projects/romclub/guides.jpg",
-        title: "Flashing Guides & Tutorials",
-        caption: "Safety-tested protocols for bootloader unlock, custom recovery (TWRP/OrangeFox), and unbricking.",
-      },
-      {
-        src: "/projects/romclub/unlock-bootloader.jpg",
-        title: "Step-by-Step Instructions",
-        caption: "Clear tutorial steps with critical data-loss warnings and essential fastboot commands.",
-      },
-      {
-        src: "/projects/romclub/about.jpg",
-        title: "Developer & Community Hub",
-        caption: "RomClub v2.0 Android Modder Edition crafted by Vasim, featuring feedback and community channels.",
-      },
-    ],
-    images: [
-      "/projects/romclub/modules.jpg",
-      "/projects/romclub/select-device.jpg",
-      "/projects/romclub/guides.jpg",
-    ],
-  },
-  {
-    number: "02",
     name: "VeilChat",
     category: "Flutter & Cybersecurity",
-    desc: "Zero-leakage, privacy-hardened WhatsApp client and security enclave featuring duress cloaking, in-feed shimmer redaction, and a local WebSocket bridge daemon.",
+    desc: "Privacy-focused WhatsApp client featuring duress cloaking, in-feed shimmer redaction, and a local WebSocket bridge daemon.",
     tools: "Flutter, Dart, Node.js, Baileys, WebSocket, AES-256",
     live: "https://github.com/vasimsamtani/VeilChat",
     isMobile: true,
@@ -852,7 +805,65 @@ const projects: Project[] = [
       "/projects/veilchat/01_WhatsApp_Bridge_Setup.png",
     ],
   },
-];
+
+  {
+    number: "02",
+    name: "GreenLight",
+    category: "Android Rider Safety App",
+    desc: "Rider safety Android app with GPS ride tracking, crash detection and an SOS flow that alerts 112 and sends SMS to emergency contacts.",
+    tools: "Java, Android Studio, Firebase Auth & Firestore, Google Maps/Places",
+    isMobile: true,
+    features: [
+      "GPS ride tracking with live location on Google Maps",
+      "Crash detection with SOS alert to 112 and SMS to emergency contacts",
+      "Community posts and direct chat for riders",
+      "Convoy voice for group rides",
+      "Rewards and leaderboard to keep riders engaged",
+      "Vehicle document locker and multilingual UI",
+    ],
+    images: [],
+  },
+  {
+    number: "03",
+    name: "RomClub",
+    category: "Android Application",
+    desc: "A dedicated Android platform designed to centralize information, modules, and recovery guides for custom ROM enthusiasts and power users.",
+    tools: "Android Studio, Java, XML, Firebase",
+    live: "https://github.com/vasimsamtani/RomClub",
+    isMobile: true,
+    screenshots: [
+      {
+        src: "/projects/romclub/modules.jpg",
+        title: "Magisk & KernelSU Modules",
+        caption: "Curated module repository with Play Integrity fixes, audio mods & 1-tap zip downloads.",
+      },
+      {
+        src: "/projects/romclub/select-device.jpg",
+        title: "Device Detection & Selector",
+        caption: "Auto-detects active hardware and filters codenames across Xiaomi, Pixel, and OnePlus.",
+      },
+      {
+        src: "/projects/romclub/guides.jpg",
+        title: "Flashing Guides & Tutorials",
+        caption: "Safety-tested protocols for bootloader unlock, custom recovery (TWRP/OrangeFox), and unbricking.",
+      },
+      {
+        src: "/projects/romclub/unlock-bootloader.jpg",
+        title: "Step-by-Step Instructions",
+        caption: "Clear tutorial steps with critical data-loss warnings and essential fastboot commands.",
+      },
+      {
+        src: "/projects/romclub/about.jpg",
+        title: "Developer & Community Hub",
+        caption: "RomClub v2.0 Android Modder Edition crafted by Vasim, featuring feedback and community channels.",
+      },
+    ],
+    images: [
+      "/projects/romclub/modules.jpg",
+      "/projects/romclub/select-device.jpg",
+      "/projects/romclub/guides.jpg",
+    ],
+  },];
 
 function ProjectCard({
   project,
@@ -931,6 +942,7 @@ function ProjectCard({
             </div>
           </div>
 
+          {project.live && (
           <a
             href={project.live}
             target="_blank"
@@ -939,6 +951,7 @@ function ProjectCard({
           >
             GitHub Project <ArrowUpRight size={14} />
           </a>
+          )}
         </div>
 
         {/* If Mobile project with screenshots, display phone mockup showcase */}
@@ -1023,6 +1036,17 @@ function ProjectCard({
                 </div>
               ))}
             </div>
+          </div>
+        ) : project.features ? (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {project.features.map((feature) => (
+              <div
+                key={feature}
+                className="rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4 text-sm sm:text-base text-[#D7E2EA]/85 font-light leading-relaxed"
+              >
+                {feature}
+              </div>
+            ))}
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
@@ -1191,7 +1215,7 @@ function EducationSection() {
       degree: "Master of Computer Applications (MCA)",
       status: "Completed",
       institution: "GLS University, Ahmedabad",
-      result: "Sem 4: 64%",
+      result: "Completed",
       period: "Postgraduate",
     },
     {
@@ -1200,20 +1224,6 @@ function EducationSection() {
       institution: "Shri V. J. Modha College of IT, Porbandar — Bhakta Kavi Narsinh Mehta University, Junagadh",
       result: "82%",
       period: "Undergraduate",
-    },
-    {
-      degree: "HSC (Class 12)",
-      status: "2021",
-      institution: "Shree O. N. Modha School, Porbandar",
-      result: "52%",
-      period: "Higher Secondary",
-    },
-    {
-      degree: "SSC (Class 10)",
-      status: "2018",
-      institution: "Shree Saraswati Science School, Porbandar",
-      result: "62%",
-      period: "Secondary School",
     },
   ];
 
