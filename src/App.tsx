@@ -1222,7 +1222,7 @@ function EducationSection() {
       degree: "Bachelor of Computer Applications (BCA)",
       status: "2021 – 2024",
       institution: "Shri V. J. Modha College of IT, Porbandar — Bhakta Kavi Narsinh Mehta University, Junagadh",
-      result: "8.2 CGPA",
+      result: "7.97 CGPA",
       period: "Undergraduate",
     },
   ];
