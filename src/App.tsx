@@ -1215,7 +1215,7 @@ function EducationSection() {
       degree: "Master of Computer Applications (MCA)",
       status: "2024 – 2026",
       institution: "GLS University, Ahmedabad",
-      result: "7.0 CGPA",
+      result: "6.25 CGPA",
       period: "Postgraduate",
     },
     {
